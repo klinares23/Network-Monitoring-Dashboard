@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local measurement history and packet captures
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.pcap
+*.pcapng
+*.pcap.gz
+*.pcapng.gz
+
+# OS, editor, and log files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
